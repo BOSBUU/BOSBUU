@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOS BUU // ボス・ブー // 悪党</title>
+  <meta name="description" content="BOS BUU — Punk-Brutalist Rage &amp; Industrial Noir. Southern California // Worldwide. Administered by THRSHLD V LLC." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #050505;
+      color: #f3efe6;
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", ui-monospace, SFMono-Regular, Menlo, monospace;
+      line-height: 1.6;
+      padding: 28px 16px 60px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .outer-shell {
+      max-width: 740px;
+      margin: 0 auto;
+      border: 1px solid #2b2927;
+      padding: 6px;
+      background-color: #070707;
+    }
+    .inner-shell {
+      border: 1px solid #4a453e;
+      padding: 28px 24px;
+      background-color: #080808;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #2e2c29;
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: #9e9689;
+      text-transform: uppercase;
+    }
+    .hanko-badge {
+      display: inline-block;
+      background-color: #c8372d;
+      color: #f3efe6;
+      border: 1px solid #e05348;
+      padding: 3px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .hero-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #f3efe6;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      gap: 16px;
+    }
+    .hero-left { flex: 1; }
+    .jp-kicker {
+      font-size: 13px;
+      letter-spacing: 5px;
+      color: #c8372d;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    h1 {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      line-height: 1.02;
+      color: #ffffff;
+    }
+    .sub {
+      margin-top: 12px;
+      font-size: 11.5px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #b5ada0;
+    }
+    .tategaki-rail {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      font-size: 15px;
+      letter-spacing: 6px;
+      color: #d6cfc2;
+      border-left: 1px solid #38342f;
+      padding-left: 12px;
+      line-height: 1.4;
+      user-select: none;
+    }
+    section {
+      margin-bottom: 28px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #22201e;
+    }
+    section:last-of-type { border-bottom: none; margin-bottom: 8px; padding-bottom: 0; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 11.5px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #9e9689;
+      font-weight: 700;
+    }
+    .sec-kanji {
+      font-size: 12px;
+      letter-spacing: 3px;
+      color: #c8372d;
+      font-weight: 700;
+    }
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    a.btn, button.btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 13px 14px;
+      border: 1px solid #f3efe6;
+      color: #f3efe6;
+      background-color: #0b0b0b;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    a.btn:hover, button.btn:hover { background-color: #f3efe6; color: #050505; }
+    a.btn-vermillion, button.btn-vermillion {
+      background-color: #c8372d;
+      border-color: #c8372d;
+      color: #f3efe6;
+    }
+    a.btn-vermillion:hover, button.btn-vermillion:hover {
+      background-color: #050505;
+      color: #f3efe6;
+      border-color: #f3efe6;
+    }
+    .catalog-note {
+      font-size: 11.5px;
+      color: #a8a093;
+      letter-spacing: 1.5px;
+    }
+    .archive-box {
+      border: 1px solid #2e2c29;
+      padding: 18px;
+      background-color: #0b0b0b;
+    }
+    .archive-box p {
+      font-size: 12px;
+      color: #cfc8bc;
+      margin-bottom: 12px;
+      letter-spacing: 1.2px;
+    }
+    .signup-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .signup-form input[type="email"] {
+      flex: 1 1 240px;
+      padding: 12px 14px;
+      border: 1px solid #4a453e;
+      background-color: #050505;
+      color: #f3efe6;
+      font-family: inherit;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    .signup-form input[type="email"]::placeholder { color: #7d766b; }
+    .signup-form button {
+      flex: 0 0 auto;
+      width: auto;
+      padding: 12px 22px;
+    }
+    .contact-list { list-style: none; font-size: 12px; letter-spacing: 1px; }
+    .contact-list li { margin-bottom: 8px; color: #b5ada0; }
+    .contact-list a { color: #f3efe6; text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #2e2c29;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 10.5px;
+      letter-spacing: 2px;
+      color: #7d766b;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <main class="outer-shell">
+    <div class="inner-shell">
+      <div class="top-bar">
+        <span>THRSHLD V // 境司</span>
+        <span class="hanko-badge">悪党</span>
+      </div>
+
+      <header class="hero-grid">
+        <div class="hero-left">
+          <div class="jp-kicker">ボス・ブー &bull; 無心の神</div>
+          <h1>BOS BUU</h1>
+          <div class="sub">Punk-Brutalist Rage &bull; Industrial Noir &bull; Southern California</div>
+        </div>
+        <div class="tategaki-rail" aria-hidden="true">
+          ムシノ神<br>境司悪党
+        </div>
+      </header>
+
+      <section>
+        <div class="sec-head">
+          <h2>01 // Sound &amp; Catalog</h2>
+          <span class="sec-kanji">音源之巻</span>
+        </div>
+        <div class="btn-grid">
+          <a class="btn btn-vermillion" href="https://spotify.com" target="_blank" rel="noopener">Spotify</a>
+          <a class="btn" href="https://apple.com" target="_blank" rel="noopener">Apple Music</a>
+          <a class="btn" href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        </div>
+        <p class="catalog-note">RELEASES: SCREAM QUEEN &bull; L O S T &bull; RAP IS DEAD &bull; FIRST FORM</p>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>02 // Visual Archive</h2>
+          <span class="sec-kanji">映像記録</span>
+        </div>
+        <div class="archive-box">
+          <p>SHOT ON CANON ELPH 190 IS. MONOCHROME XEROX &amp; MOSH-PIT FIELD FOOTAGE.</p>
+          <a class="btn" href="https://youtube.com" target="_blank" rel="noopener">Enter Visual Archive</a>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>03 // Direct Transmission</h2>
+          <span class="sec-kanji">秘密結社</span>
+        </div>
+        <div class="archive-box">
+          <p>NO ALGORITHMS. DIRECT DISPATCH FOR SECRET WAREHOUSE SHOWS, PRIVATE DROPS &amp; VAULT AUDIO.</p>
+          <form class="signup-form" action="https://formspree.io" method="POST">
+            <input type="email" name="email" placeholder="ENTER EMAIL ADDRESS..." required />
+            <input type="hidden" name="source" value="BOS BUU Portal" />
+            <button type="submit" class="btn btn-vermillion">Join List</button>
+          </form>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>04 // Bookings &amp; Press</h2>
+          <span class="sec-kanji">連絡窓口</span>
+        </div>
+        <ul class="contact-list">
+          <li>LIVE SHOWS &amp; ROUTING: <a href="mailto:bookings@bosbuu.com">bookings@bosbuu.com</a></li>
+          <li>PRESS &amp; EPK REQUESTS: <a href="mailto:press@bosbuu.com">press@bosbuu.com</a></li>
+        </ul>
+      </section>
+
+      <footer>
+        <span>&copy; 2027 BOS BUU // THRSHLD V LLC</span>
+        <span>漆黒 &bull; 朱色 &bull; 境司悪党</span>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
