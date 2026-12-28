@@ -1,4 +1,9 @@
-## Hi there 👋
+![THRSHLD V // BOS BUU](./banner.png)
+
+**TRAP RAGE • INDUSTRIAL TRAP • DARK PLUGG**  
+*Administered by THRSHLD V LLC // House Sakai-shi Akutō (境司悪党)*
+
+
 
 <!--
 **BOSBUU/BOSBUU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
